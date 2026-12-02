@@ -1,5 +1,29 @@
 [
  {
+  "data": "2026-12-02",
+  "edicao": 3,
+  "manchete": {
+   "pt": "Behringer fecha o centro alemão onde nasceu, e o fundador fala em empresa “sem funcionários”",
+   "en": "Behringer closes the German centre where it was born, as its founder talks of a company “with no employees”"
+  },
+  "data_extenso": {
+   "pt": "quarta, 2 de dezembro de 2026",
+   "en": "Wednesday, December 2, 2026"
+  }
+ },
+ {
+  "data": "2026-11-25",
+  "edicao": 2,
+  "manchete": {
+   "pt": "TIDAL diz “tchau” à música feita só por IA: remoções começam em 9 de dezembro",
+   "en": "TIDAL says goodbye to fully AI-made music: removals start December 9"
+  },
+  "data_extenso": {
+   "pt": "quarta, 25 de novembro de 2026",
+   "en": "Wednesday, November 25, 2026"
+  }
+ },
+ {
   "data": "2026-11-18",
   "edicao": 1,
   "manchete": {
